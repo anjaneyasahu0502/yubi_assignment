@@ -1,0 +1,15 @@
+{
+  "name": "yubi-challenge-4",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "node --test tests/invariant.test.js",
+    "verify": "node --test tests/invariant.test.js && wrangler deploy --dry-run"
+  },
+  "devDependencies": {
+    "wrangler": "4.14.0"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "yubi-voice-invariant-auditor",
+  "main": "src/index.js",
+  "compatibility_date": "2025-04-28",
+  "workers_dev": true
+}
